@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness & Nutrition AI - Konsultasi Gizi & Kebugaran</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-dumbbell"></i>
+                <span>FitNut AI</span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#layanan">Layanan</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+                <li><a href="#" class="nav-cta" onclick="chatApp.toggleChat(); return false;">Mulai Chat</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="beranda">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Konsultasi Gizi & Kebugaran dengan <span class="gradient-text">AI Cerdas</span></h1>
+                <p>Dapatkan saran nutrisi dan program olahraga yang dipersonalisasi oleh AI kami. Tersedia 24/7 untuk membantu Anda mencapai gaya hidup lebih sehat.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="chatApp.toggleChat()">
+                        <i class="fas fa-comment-dots"></i> Chat dengan AI
+                    </button>
+                    <a href="#layanan" class="btn-secondary">Pelajari Lebih Lanjut</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>24/7</h3>
+                        <p>Tersedia</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100%</h3>
+                        <p>Gratis Konsultasi</p>
+                    </div>
+                    <div class="stat">
+                        <h3>&lt;3s</h3>
+                        <p>Response Time</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <i class="fas fa-robot"></i>
+                    <h3>AI Assistant</h3>
+                    <p>"Halo! Saya siap membantu program diet dan olahraga Anda 💪"</p>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#layanan"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="layanan">
+        <div class="container">
+            <div class="section-header">
+                <h2>Layanan Kami</h2>
+                <p>Solusi lengkap untuk kebutuhan gizi dan kebugaran Anda</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Konsultasi Gizi</h3>
+                    <p>Dapatkan rekomendasi diet sehat dan pola makan yang sesuai dengan kondisi tubuh Anda.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Program Olahraga</h3>
+                    <p>Rencana latihan yang dipersonalisasi untuk membantu Anda mencapai target kebugaran.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Hitung Kalori</h3>
+                    <p>Perhitungan kebutuhan kalori harian berdasarkan BMI dan aktivitas fisik Anda.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Tips Sehat</h3>
+                    <p>Informasi kesehatan terkini dan tips menjaga stamina tubuh setiap hari.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="tentang">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Tentang FitNut AI</h2>
+                    <p>Kami adalah platform konsultasi gizi dan kebugaran berbasis AI pertama di Indonesia yang menyediakan layanan <strong>gratis</strong> dan <strong>instan</strong>.</p>
+                    <p>Dengan teknologi Gemini AI, kami memberikan saran yang akurat, profesional, dan dipersonalisasi untuk setiap pengguna.</p>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check-circle"></i> Ahli gizi virtual tersedia kapan saja</li>
+                        <li><i class="fas fa-check-circle"></i> Rekomendasi berbasis data ilmiah</li>
+                        <li><i class="fas fa-check-circle"></i> Privasi terjaga 100%</li>
+                        <li><i class="fas fa-check-circle"></i> Bahasa Indonesia yang mudah dipahami</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="about-visual">
+                        <i class="fas fa-brain"></i>
+                        <div class="pulse-ring"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Siap Memulai Gaya Hidup Sehat?</h2>
+                <p>Konsultasikan program diet dan olahraga terbaik untuk Anda sekarang juga. Gratis!</p>
+                <button class="btn-primary btn-large" onclick="chatApp.toggleChat()">
+                    <i class="fas fa-paper-plane"></i> Mulai Chat Sekarang
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="kontak">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hubungi Kami</h2>
+                <p>Kunjungi atau hubungi kami untuk informasi lebih lanjut</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Alamat</h3>
+                    <p>Jl. Margonda<br>Depok, Jawa Barat</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Telepon</h3>
+                    <p>+62 823-9384-324</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>fahri@fitnes.io</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Jam Operasional</h3>
+                    <p>Online 24/7</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-dumbbell"></i>
+                    <span>FitNut AI</span>
+                </div>
+                <p class="footer-text">Fitness and Nutrition AI Consultant. Solusi gizi & kebugaran berbasis AI.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p class="copyright"> FitNut AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbot-widget">
+        <!-- Toggle Button -->
+        <button class="chatbot-toggle" id="chatbot-toggle" onclick="chatApp.toggleChat()">
+            <i class="fas fa-comment-dots"></i>
+            <span class="notification-dot" id="notification-dot"></span>
+        </button>
+
+        <!-- Chat Window -->
+        <div class="chat-window" id="chat-window">
+            <!-- Chat Header -->
+            <div class="chat-header-widget">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div>
+                        <h4>FitNut AI</h4>
+                        <span class="status"><span class="status-dot"></span> Online</span>
+                    </div>
+                </div>
+                <div class="chat-header-actions">
+                    <button class="action-btn" onclick="chatApp.startNewChat()" title="Chat Baru">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <button class="action-btn" onclick="chatApp.toggleHistory()" title="Riwayat">
+                        <i class="fas fa-history"></i>
+                    </button>
+                    <button class="action-btn" onclick="chatApp.toggleChat()" title="Tutup">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- History Panel (Slide-in) -->
+            <div class="history-panel" id="history-panel">
+                <div class="history-header">
+                    <h5><i class="fas fa-history"></i> Riwayat Chat</h5>
+                    <button class="action-btn" onclick="chatApp.toggleHistory()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                <div class="history-list-widget" id="history-list-widget">
+                    <!-- History items rendered here -->
+                </div>
+            </div>
+
+            <!-- Chat Messages -->
+            <div id="chat-box-widget" class="chat-box-widget">
+                <div class="welcome-chat">
+                    <div class="welcome-chat-icon">🥗</div>
+                    <h4>Halo! Saya FitNut AI</h4>
+                    <p>Asisten gizi dan kebugaran profesional Anda. Ada yang bisa saya bantu?</p>
+                </div>
+            </div>
+
+            <!-- Chat Input -->
+            <form id="chat-form-widget" class="chat-form-widget" onsubmit="chatApp.handleSubmit(event)">
+                <input 
+                    type="text" 
+                    id="user-input-widget" 
+                    placeholder="Ketik pesan Anda..." 
+                    autocomplete="off"
+                >
+                <button type="submit">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
